@@ -157,4 +157,32 @@ This sets up all of the routing needed to get notifications to Slack, now we jus
 
 
 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/4441fbdd-b409-4d5f-bb94-7d20f7c4e50d)
+
+Set the Name to “Report to #zabbix-test Slack” or whatever you named your channel. This is where you clearly define what triggers will cause notifications to go to Slack. The easiest way to keep your Zabbix system under control is to use Tags here. I’ll set mine to “Tag value” and have the name be “#slack_zabbix-test” “equals” “1”. This means any tag with the name of #slack_zabbix-test and the value of 1 will be sent to the Slack channel #zabbix-test.
+
+
+when you click on it add a condition if for host or host group or trigger 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/418b31eb-36b7-4b6d-b058-d469ca41d715)
+
+when you click on add
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/98bf2e6e-b1b3-4034-a1f8-4af92292f605)
+
+click on 2nd tab Operations:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/53108fc9-dee5-42cb-9ac8-38aac1335b8f)
+
+
+can add for user or user group and after all of these click update  :
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/161fba42-2805-4b23-961f-fec4eab48ccc)
+ 
+
+
+
+you can make more Trigger actions and Get Enable it in most right corner :
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/fee1d27f-8f40-47eb-9a02-58ab6b77cc86)
+
+
+
 
