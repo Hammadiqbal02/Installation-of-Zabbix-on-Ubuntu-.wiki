@@ -139,6 +139,22 @@ if you did not get check and verify it your app is install on your channel
 
 ![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/c8449d0f-cb33-48ce-a79f-7dfb86a051c6)
 
+Now just navigate to Adminstration > Users. You will need to create a user for every channel or direct message that is used. For example, I want to send notifications to #zabbix-test channel, so I create a user specifically for that. If I wanted to send notifications to #zabbix-alerts also, I would have to create a second user. So to start I am creating Alias “Slack_zabbix-test” and it is added to the Group “No access to the frontend”:
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/d73782ea-cf39-4ebd-9020-cca9ee40e59e)
+Go to the Media tab and add the Type “Slack” and Send to should be your channel name, so for my case it is #zabbix-test:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/a410145e-5f11-4a5c-8700-93da1a484bd0)
+
+
+Leave all the severity levels default, we will define what triggers cause notifications with Actions. Add the Media and add the user:
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/60969e99-8667-43de-982c-2fed56cc7362)
+
+
+This sets up all of the routing needed to get notifications to Slack, now we just need to setup triggers to cause notifications. Navigate to 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/4e3e8d21-a7f4-4420-9fe9-4b8d15800a9d)
+
 
 
 
