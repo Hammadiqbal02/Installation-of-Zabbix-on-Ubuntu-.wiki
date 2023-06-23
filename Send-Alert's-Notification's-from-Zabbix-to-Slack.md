@@ -1,0 +1,98 @@
+## Slack Setup
+The first step is to create an App and retrieve a Slack bot token. Slack’s API works really well but if your workplace has been in use for years it can be frustrating to find the correct page that has the information you need. They seem to have changed their API a few times and it’s not very clear which page you need to go to for which tokens, and what those tokens specifically do. I’ll try to make it clear in these instructions.
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/4c8d6d73-d8ce-47e5-8a54-c8e3e9beb997)
+
+
+Start at https://api.slack.com/apps. You will need to login to your Workplace if you are not logged in already. When logged in, the page should look like this:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/f6577f72-304a-4f59-a3c8-2bdb701059d4)
+
+
+Click on Create an App. Name the app Zabbix Alerts or something similar:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/fd28fd01-306c-4b65-b9c4-ebd36642aabf)
+
+
+It should take you to the Basic Information for your new app:
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/a1be1855-cbc1-4566-b03b-0571a52d890a)
+
+
+Click on “Bots” on the bottom left. Now you are directed to App Home (which is not the Bots page)
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/96c0b751-e59c-49ca-b747-3673be071f5f)
+
+
+click on :OAuth and Permission and get bot-token 
+
+![c](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/7f147412-2e55-43ea-805b-51cab19df021)
+
+Under Bot Token Scopes add an OAuth Scope of “chat:write”:
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/6bda2205-b2ba-4a0b-a31e-d6fa7aeb8fa3)
+
+
+Now that the Bot Token has a scope, the “Install App in Workplace” button located on the same page (OAuth & Permissions) should be green. Click on it and it should redirect you to a page, then be redirected back to the OAuth & Permissions page, but now you have a Bot User OAuth Access Token:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/1ca06180-13b3-42c9-8df9-17703bca3a43)
+
+
+The last step is to create a test Slack channel and add the app. Open Slack and create a channel named zabbix-test or whatever you want to name it:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/ff93adca-f670-48b7-8ade-9607014f1686)
+
+
+Since Slack is so intuitive you have to click the (i) Details button in the top right corner of the channel box, then click More, then click Add apps. From there you can select your Zabbix Alerts app:
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/8793f4bd-4ea4-4d63-8c0f-d32ebd60d529)
+
+
+When you click Add it will say something about Zabbix Alerts in the main chat area:
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/bce9e1e9-e764-47ee-b5bb-1b6cfb7d0e83)
+
+That should be all that is required for Slack setup. Everything else is on Zabbix now.
+
+
+Zabbix Setup
+I highly, highly recommend considering updating to Zabbix 5.0+ for the sole reason that it allows for secret macros. The official documentation for Zabbix 6.4.3 Slack integration allows any user with access to global macros to see the bot token in plain text.
+
+
+IF YOU DON'T HAVE SLACK FILE YOU CAN DOWNLOAD IT FROM ZABBIX OFFICAL:
+
+https://git.zabbix.com/projects/ZBX/repos/zabbix/browse/templates/media/slack/media_slack.yaml
+
+
+you will get your machine server-compatible version from here : 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/5afa150b-1eb0-4cc7-8800-0b259e340fa2)
+
+
+
+## Zabbix Webhook configuration
+Create a global macro
+1. Before setting up the Webhook, you need to setup the global macro {$ZABBIX.URL}, which must contain the URL to the Zabbix frontend.
+
+2. In the Administration > Media types section, import the [media_slack.yaml](https://git.zabbix.com/projects/ZBX/repos/zabbix/browse/templates/media/slack/media_slack.yaml)
+
+3. Open the added Slack media type and set bot_token to the previously created token.
+
+You can also choose between two notification modes:
+alarm (default)
+Update messages will be attached as replies to Slack message thread
+Recovery message from Zabbix will update initial message
+event
+Recovery and update messages from Zabbix will be posted as new messages
+4. Click the Update button to save the Webhook settings.
+
+5. To receive notifications in Slack, you need to create a Zabbix user and add Media with the Slack type.
+
+The Send to field can contain several variants of values:
+
+Channel name in #channel_name format
+User name in @slack_user format for direct messages
+Identifier (for example: GQMNQ5G5R)
+6. You must add your bot to the target channel
+
+
+
