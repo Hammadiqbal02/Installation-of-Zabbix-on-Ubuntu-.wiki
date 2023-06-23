@@ -103,11 +103,18 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
 
 The default URL for Zabbix UI when using Apache web server is [http://host/zabbix/](http://host/zabbix/)
 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/5b9c32c6-7e76-478d-891e-7b6531f66a50)
+
+
 <!--Username: Admin-->
 
 <!--Password: zabbix-->
 
 Following dashboard will appear upon login:
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/a8bd3c90-7ab1-4792-b574-f09c4d14c665)
+
 
 \
 Since my Zabbix Server is monitoring different machines, it is showing their respective statuses and triggers. As we installed **Zabix-Agent** in our linux machine hosting the **Zabbix-Server**, it's monitoring is done by default, which you can see in your **Monitoring \> Hosts** tab.
