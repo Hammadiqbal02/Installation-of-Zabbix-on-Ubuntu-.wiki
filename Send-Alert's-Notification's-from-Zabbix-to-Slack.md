@@ -131,6 +131,13 @@ Click on Test and enter value's:
 
 
 
+open your slack app and see 
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/fd691867-8687-474d-b42d-5a1adad1fc60)
+
+if you did not get check and verify it your app is install on your channel 
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/c8449d0f-cb33-48ce-a79f-7dfb86a051c6)
 
 
 
