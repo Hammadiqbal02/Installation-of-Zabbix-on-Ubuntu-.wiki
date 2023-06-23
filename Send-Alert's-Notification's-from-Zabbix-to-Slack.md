@@ -55,6 +55,8 @@ When you click Add it will say something about Zabbix Alerts in the main chat ar
 That should be all that is required for Slack setup. Everything else is on Zabbix now.
 
 
+
+
 Zabbix Setup
 I highly, highly recommend considering updating to Zabbix 5.0+ for the sole reason that it allows for secret macros. The official documentation for Zabbix 6.4.3 Slack integration allows any user with access to global macros to see the bot token in plain text.
 
@@ -68,6 +70,9 @@ you will get your machine server-compatible version from here :
 ![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/5afa150b-1eb0-4cc7-8800-0b259e340fa2)
 
 
+you can create and import Media type's if slack not available 
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/f8521945-4f52-4778-bd72-f80b34c6ed73)
 
 ## Zabbix Webhook configuration
 Create a global macro
@@ -93,6 +98,40 @@ Channel name in #channel_name format
 User name in @slack_user format for direct messages
 Identifier (for example: GQMNQ5G5R)
 6. You must add your bot to the target channel
+
+
+
+### You cna add Macros here : 
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/c88cdae5-3a74-4105-853b-0327d0a8445b)
+
+
+
+nce you upload that, there should be a green bar at the top of the screen that says success, then navigate back to the Media types page and select Slack. You should be presented with many fields:
+You must Enable it 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/fdc96131-3287-45b2-8604-3a230bf0e599)
+
+whne you click on slack it will open like below : 
+
+bot_token is set for {$SLACKTOKEN} put the bot token
+Remember to scroll to the bottom and click Update when you make any updates.
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/a1a7804d-c000-422c-b45b-95314d2afcd2)
+
+## Now need to Test the Notification Alert
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/e309b2ac-e7ce-4387-9de5-ccdee0340e8f)
+
+Click on Test and enter value's:
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/ec828456-029c-446d-8bd9-d828eef98243)
+
+
+
+
 
 
 
