@@ -101,7 +101,7 @@ Identifier (for example: GQMNQ5G5R)
 
 
 
-### You cna add Macros here : 
+### You can add Macros here :  $Zabbix_url : hhtp://ip/zabbix   $Zabbix.url=ip   in macros  
 
 ![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/c88cdae5-3a74-4105-853b-0327d0a8445b)
 
@@ -180,8 +180,34 @@ can add for user or user group and after all of these click update  :
 
 
 
-you can make more Trigger actions and Get Enable it in most right corner :
+you can make more Trigger actions and Get Enable them in the most right corner :
 ![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/fee1d27f-8f40-47eb-9a02-58ab6b77cc86)
+
+
+
+Click Update then head over to Monitoring > Problems and make sure a  host is selected. After a minute or two you should see the problems start. If you look under Actions you will see it also sent a notification to Slack.
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/cdbffa0d-5073-4e7d-9b89-031e3a014977)
+
+
+if there is a problem it will show like below
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/3705cc1a-188f-4009-8c50-81dbbdc579ab)
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/e6016274-52eb-4341-8333-21517d127a56)
+
+
+after the source is up it will show recovery alert 
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/d269fcb4-9bbd-47a1-b806-cadd498a50a8)
+
+
+![image](https://github.com/Hammadiqbal02/Installation-of-Zabbix-on-Ubuntu-/assets/136422749/2943ea43-3df6-40d8-9c37-01930270e04a)
+
+
+# Conclusion
+Any trigger generated in Zabbix can be specifically routed to any Slack channel as a message with details about the host experiencing the trigger. It is not difficult to setup and it provides users with simple notifications that don’t require checking Zabbix.
+
 
 
 
