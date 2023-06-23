@@ -14,7 +14,7 @@ Edit file /etc/zabbix/nginx.conf uncomment and set 'listen' and 'server_name' di
 
 👍 server_name your zabbix_ip;
 
-Diable Apache2 and stop it and then check status:
+## Disable Apache2 and stop it and then check status:
 
 👍 systemctl stop apache2
 
@@ -26,7 +26,7 @@ Diable Apache2 and stop it and then check status:
 
 👍 systemctl status apach2 
 
-# Start Zabbix server and agent processes
+## Start Zabbix server and agent processes
 Start Zabbix server and agent processes and make it start at system boot.
 
 
